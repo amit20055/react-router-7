@@ -1,11 +1,11 @@
 
-import Main82 from "./Main82"
-import Main83 from "./main83"
+import Main86 from "./main86"
+import Main87 from "./main87"
 function App() {
 
   return (
     <>
-    <Main83/>
+    <Main87/>
     </>
   )
 }
